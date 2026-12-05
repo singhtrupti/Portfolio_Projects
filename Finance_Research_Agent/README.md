@@ -6,7 +6,11 @@ An AI agent that answers one question using official SEC data, with a human appr
 
 **Built with:** Google Agent Development Kit (ADK), Gemini 3.5 Flash-Lite, SEC EDGAR data, in a Kaggle notebook
 
-**▶️ [Watch the demo (2:45)](Demo_Finance_Research_Agent.mp4)** · 📓 [Notebook](finance-research-agent.ipynb) · 📄 [Full write-up (PDF)](Finance_Research_Agent_Writeup.pdf)
+📓 [Notebook](finance-research-agent.ipynb) · 📄 [Full write-up (PDF)](Finance_Research_Agent_Writeup.pdf)
+
+## Demo (2:45)
+
+https://github.com/user-attachments/assets/f941eb93-b063-46e0-acf0-39d8f4d31998
 
 ---
 
