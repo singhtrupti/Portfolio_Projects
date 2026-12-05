@@ -2,12 +2,12 @@
 
 Data analysis projects by **Trupti Singh**, listed in the order I built them.
 
-| # | Project | Tools | How it was built |
-|---|---|---|---|
-| 1 | [COVID-19 SQL Data Exploration](SQL_Data_Exploration.sql) | SQL (SQLite) | I typed every query myself, no AI tools |
-| 2 | [Alphabet (Google) Financial Performance Analysis, FY2019–FY2025](Alphabet_Financial_Analysis/) | SQL, Python, Tableau | **Built with Claude Code** (an AI coding assistant). I chose the questions, checked the figures against the 10-K filings, and reviewed every query |
-| 3 | [Nashville Housing SQL Data Cleaning](SQL_Data_Cleaning.sql) | SQL (SQLite) | I wrote the queries myself, no AI tools |
-| 4 | [Bike Sales Dashboard](bike-sales-dashboard/) | Microsoft Excel | I built the dashboard myself in Excel |
+| # | Project | Question it answers | Tools and why | How it was built |
+|---|---|---|---|---|
+| 1 | [COVID-19 SQL Data Exploration](SQL_Data_Exploration.sql) | How did infection rates, death rates and vaccinations differ by country and continent? | **SQL (SQLite):** the data was too large for a spreadsheet, and SQL made it easy to join the deaths and vaccinations tables | I wrote every query myself, without AI tools. I used joins, CTEs, window functions and temp tables to calculate rolling vaccination totals and the percent of each population infected. **Key finding:** by April 2021, about 2.1% of reported COVID cases worldwide had resulted in death. Andorra had the highest share of its population infected (about 17%), and the United States had the highest total death count (about 576,000). |
+| 2 | [Alphabet (Google) Financial Performance Analysis, FY2019–FY2025](Alphabet_Financial_Analysis/) | Where is Alphabet's growth coming from, and is it becoming more profitable? | **SQL** to answer 8 business questions, **Python** to check that every number ties out to the 10-K, and **Tableau** to show the trends to a non-technical audience | Built with Claude Code (an AI coding assistant). I chose the questions, checked every figure against the 10-K filings, and reviewed every query. **Key finding:** Google Cloud went from a 52% loss to a 24% profit margin in six years, but AI spending (capex up 74% in 2025) kept free cash flow flat at about $73B. |
+| 3 | [Nashville Housing SQL Data Cleaning](SQL_Data_Cleaning.sql) | How do you turn about 56,000 messy housing records into data that's ready for analysis? | **SQL (SQLite):** cleaning steps written as queries can be repeated and checked, unlike manual edits in a spreadsheet | I wrote the queries myself, without AI tools. I filled missing addresses with a self-join, split addresses into separate columns, changed Y/N to Yes/No, and removed duplicates with `ROW_NUMBER()`. **Result:** filled 29 missing property addresses, standardized 451 inconsistent "Sold as Vacant" values, and removed 104 duplicate sales records. |
+| 4 | [Bike Sales Dashboard](bike-sales-dashboard/) | Which customer groups (by income, age and commute distance) are most likely to buy a bike? | **Excel:** pivot tables and slicers let a manager filter the results themselves, without needing code | I built the dashboard myself in Excel. I cleaned the data, grouped ages into brackets, and built interactive charts. **Key finding:** customers aged 31–54 were the only age group where buyers outnumbered non-buyers, and customers living 0–1 miles from work were the most likely to buy. |
 
 ---
 
